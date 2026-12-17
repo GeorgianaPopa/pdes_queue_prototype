@@ -1,0 +1,14 @@
+# Mediu virtual Python
+.venv/
+venv/
+env/
+
+# Fișiere compilate și cache Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Fișiere temporare de sistem / Word
+.DS_Store
+Thumbs.db
+~$*.docx
